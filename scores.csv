@@ -1,0 +1,9 @@
+year,model,samples,accuracy,precision,recall,F1,MSE,R2
+2018,DummyClassifier,7461,0.4538,0.0908,0.2,0.1249,,
+2018,LogisticRegression,7461,0.475,0.2659,0.2486,0.2299,,
+2019,DummyClassifier,6724,0.4137,0.0827,0.2,0.1171,,
+2019,LogisticRegression,6724,0.5321,0.3423,0.2909,0.2705,,
+2018,DummyRegressor,7461,,,,,1.1116,-0.0076
+2018,Ridge,7461,,,,,1.0065,0.0876
+2019,DummyRegressor,6724,,,,,1.0085,-0.0139
+2019,Ridge,6724,,,,,0.9019,0.0933
